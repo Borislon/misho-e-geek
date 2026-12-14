@@ -1,0 +1,7 @@
+C:\Users\User\Music\Masho\26.12.14mishoegeek\26.12.14mishoegeek\obj\Debug\26.12.14mishoegeek.csproj.AssemblyReference.cache
+C:\Users\User\Music\Masho\26.12.14mishoegeek\26.12.14mishoegeek\obj\Debug\26.12.14mishoegeek.csproj.CoreCompileInputs.cache
+C:\Users\User\Music\Masho\26.12.14mishoegeek\26.12.14mishoegeek\bin\Debug\26.12.14mishoegeek.exe.config
+C:\Users\User\Music\Masho\26.12.14mishoegeek\26.12.14mishoegeek\bin\Debug\26.12.14mishoegeek.exe
+C:\Users\User\Music\Masho\26.12.14mishoegeek\26.12.14mishoegeek\bin\Debug\26.12.14mishoegeek.pdb
+C:\Users\User\Music\Masho\26.12.14mishoegeek\26.12.14mishoegeek\obj\Debug\26.12.14mishoegeek.exe
+C:\Users\User\Music\Masho\26.12.14mishoegeek\26.12.14mishoegeek\obj\Debug\26.12.14mishoegeek.pdb
